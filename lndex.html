@@ -1,0 +1,504 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+<html>
+<head>
+<script type="text/javascript">
+
+  var _gaq = _gaq || [];
+  _gaq.push(['_setAccount', 'UA-19951066-1']);
+  _gaq.push(['_setDomainName', '.zebruar.com']);
+  _gaq.push(['_trackPageview']);
+
+  (function() {
+    var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+    ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+    var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+  })();
+
+</script>
+<!-- saved from url=(0023)http://www.zebruar.com/ --><!-- saved from url=(0023)http://www.zebruar.com/ -->
+  <title>Zebruar.com - interaktive Medien, Architektur ,Rainer
+Hansmeyer,Meerbusch, D&uuml;sseldorf,Kunst ,St&auml;dtebau,
+architecture, St&auml;dtebau, townplaning, 3d , Animationen ,
+animation, Webdesign, Flash , Fotografie, Cad, Projektleitung,
+Werkplanung, Entwurf, Rainer Hansmeyer, Oststr.52 40667 Meerbusch,
+Germany, D&uuml;sseldorf, NRW,</title>
+
+
+  <meta http-equiv="Content-Language" content="en-us">
+
+  <meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+
+  <link href="zebruar0.htm" type="text/css" rel="stylesheet">
+
+  <style type="text/css">#a108 {
+COLOR: black; TEXT-DECORATION: underline
+}
+#a201 {
+COLOR: black; TEXT-DECORATION: underline
+}
+  </style>
+  <meta name="google-site-verification" content="3sDydX8oNClp7fsjbqAm4KvUqxt8Wy09_esE8vv1nJ0">
+
+  <meta content="MSHTML 6.00.2800.1106" name="GENERATOR">
+
+  <script language="JavaScript">
+<!--
+<!--
+function MM_reloadPage(init) { //reloads the window if Nav4 resized
+if (init==true) with (navigator) {if ((appName=="Netscape")&&(parseInt(appVersion)==4)) {
+document.MM_pgW=innerWidth; document.MM_pgH=innerHeight; onresize=MM_reloadPage; }}
+else if (innerWidth!=document.MM_pgW || innerHeight!=document.MM_pgH) location.reload();
+}
+MM_reloadPage(true);
+// -->
+function MM_timelineGoto(tmLnName, fNew, numGotos) { //v2.0
+//
+var i,j,tmLn,props,keyFrm,sprite,numKeyFr,firstKeyFr,lastKeyFr,propNum,theObj;
+if (document.MM_Time == null) MM_initTimelines(); //if *very* 1st time
+tmLn = document.MM_Time[tmLnName];
+if (numGotos != null)
+if (tmLn.gotoCount == null) tmLn.gotoCount = 1;
+else if (tmLn.gotoCount++ >= numGotos) {tmLn.gotoCount=0; return}
+jmpFwd = (fNew > tmLn.curFrame);
+for (i = 0; i < tmLn.length; i++) {
+sprite = (jmpFwd)? tmLn[i] : tmLn[(tmLn.length-1)-i]; //count bkwds if jumping back
+if (sprite.charAt(0) == "s") {
+numKeyFr = sprite.keyFrames.length;
+firstKeyFr = sprite.keyFrames[0];
+lastKeyFr = sprite.keyFrames[numKeyFr - 1];
+if ((jmpFwd && fNew<firstKeyFr) || (!jmpFwd && lastKeyFr<fNew)) continue; //skip if untouchd
+for (keyFrm=1; keyFrm<numKeyFr && fNew>=sprite.keyFrames[keyFrm]; keyFrm++);
+for (j=0; j<sprite.values.length; j++) {
+props = sprite.values[j];
+if (numKeyFr == props.length) propNum = keyFrm-1 //keyframes only
+else propNum = Math.min(Math.max(0,fNew-firstKeyFr),props.length-1); //or keep in legal range
+if (sprite.obj != null) {
+if (props.prop2 == null) sprite.obj[props.prop] = props[propNum];
+else sprite.obj[props.prop2][props.prop] = props[propNum];
+} }
+} else if (sprite.charAt(0)=='b' && fNew == sprite.frame) eval(sprite.value);
+}
+tmLn.curFrame = fNew;
+if (tmLn.ID == 0) eval('MM_timelinePlay(tmLnName)');
+}
+function MM_timelinePlay(tmLnName, myID) { //v1.2
+//
+var i,j,tmLn,props,keyFrm,sprite,numKeyFr,firstKeyFr,propNum,theObj,firstTime=false;
+if (document.MM_Time == null) MM_initTimelines(); //if *very* 1st time
+tmLn = document.MM_Time[tmLnName];
+if (myID == null) { myID = ++tmLn.ID; firstTime=true;}//if new call, incr ID
+if (myID == tmLn.ID) { //if Im newest
+setTimeout('MM_timelinePlay("'+tmLnName+'",'+myID+')',tmLn.delay);
+fNew = ++tmLn.curFrame;
+for (i=0; i<tmLn.length; i++) {
+sprite = tmLn[i];
+if (sprite.charAt(0) == 's') {
+if (sprite.obj) {
+numKeyFr = sprite.keyFrames.length; firstKeyFr = sprite.keyFrames[0];
+if (fNew >= firstKeyFr && fNew <= sprite.keyFrames[numKeyFr-1]) {//in range
+keyFrm=1;
+for (j=0; j<sprite.values.length; j++) {
+props = sprite.values[j]; if (numKeyFr != props.length) {
+if (props.prop2 == null) sprite.obj[props.prop] = props[fNew-firstKeyFr];
+else sprite.obj[props.prop2][props.prop] = props[fNew-firstKeyFr];
+} else {
+while (keyFrm<numKeyFr && fNew>=sprite.keyFrames[keyFrm]) keyFrm++;
+if (firstTime || fNew==sprite.keyFrames[keyFrm-1]) {
+if (props.prop2 == null) sprite.obj[props.prop] = props[keyFrm-1];
+else sprite.obj[props.prop2][props.prop] = props[keyFrm-1];
+} } } } }
+} else if (sprite.charAt(0)=='b' && fNew == sprite.frame) eval(sprite.value);
+if (fNew > tmLn.lastFrame) tmLn.ID = 0;
+} }
+}
+function MM_swapImgRestore() { //v3.0
+var i,x,a=document.MM_sr; for(i=0;a&&i<a.length&&(x=a[i])&&x.oSrc;i++) x.src=x.oSrc;
+}
+function MM_preloadImages() { //v3.0
+var d=document; if(d.images){ if(!d.MM_p) d.MM_p=new Array();
+var i,j=d.MM_p.length,a=MM_preloadImages.arguments; for(i=0; i<a.length; i++)
+if (a[i].indexOf("#")!=0){ d.MM_p[j]=new Image; d.MM_p[j++].src=a[i];}}
+}
+function MM_findObj(n, d) { //v4.01
+var p,i,x; if(!d) d=document; if((p=n.indexOf("?"))>0&&parent.frames.length) {
+d=parent.frames[n.substring(p+1)].document; n=n.substring(0,p);}
+if(!(x=d[n])&&d.all) x=d.all[n]; for (i=0;!x&&i<d.forms.length;i++) x=d.forms[i][n];
+for(i=0;!x&&d.layers&&i<d.layers.length;i++) x=MM_findObj(n,d.layers[i].document);
+if(!x && d.getElementById) x=d.getElementById(n); return x;
+}
+function MM_swapImage() { //v3.0
+var i,j=0,x,a=MM_swapImage.arguments; document.MM_sr=new Array; for(i=0;i<(a.length-2);i+=3)
+if ((x=MM_findObj(a[i]))!=null){document.MM_sr[j++]=x; if(!x.oSrc) x.oSrc=x.src; x.src=a[i+2];}
+}
+
+function MM_initTimelines() { //v4.0
+    //MM_initTimelines() Copyright 1997 Macromedia, Inc. All rights reserved.
+    var ns = navigator.appName == "Netscape";
+    var ns4 = (ns && parseInt(navigator.appVersion) == 4);
+    var ns5 = (ns && parseInt(navigator.appVersion) > 4);
+    var macIE5 = (navigator.platform ? (navigator.platform == "MacPPC") : false) && (navigator.appName == "Microsoft Internet Explorer") && (parseInt(navigator.appVersion) >= 4);
+    document.MM_Time = new Array(1);
+    document.MM_Time[0] = new Array(2);
+    document.MM_Time["Timeline1"] = document.MM_Time[0];
+    document.MM_Time[0].MM_Name = "Timeline1";
+    document.MM_Time[0].fps = 15;
+    document.MM_Time[0][0] = new String("sprite");
+    document.MM_Time[0][0].slot = 2;
+    if (ns4)
+        document.MM_Time[0][0].obj = document["a6"];
+    else if (ns5)
+        document.MM_Time[0][0].obj = document.getElementById("a6");
+    else
+        document.MM_Time[0][0].obj = document.all ? document.all["a6"] : null;
+    document.MM_Time[0][0].keyFrames = new Array(1, 6, 16, 20);
+    document.MM_Time[0][0].values = new Array(2);
+    if (ns5 || macIE5)
+        document.MM_Time[0][0].values[0] = new Array("830px", "828px", "827px", "825px", "823px", "821px", "823px", "825px", "827px", "829px", "831px", "833px", "835px", "837px", "839px", "841px", "838px", "835px", "833px", "830px");
+    else
+        document.MM_Time[0][0].values[0] = new Array(830,828,827,825,823,821,823,825,827,829,831,833,835,837,839,841,838,835,833,830);
+    document.MM_Time[0][0].values[0].prop = "left";
+    if (ns5 || macIE5)
+        document.MM_Time[0][0].values[1] = new Array("20px", "20px", "20px", "20px", "21px", "21px", "21px", "21px", "21px", "21px", "21px", "21px", "21px", "21px", "21px", "21px", "21px", "20px", "20px", "20px");
+    else
+        document.MM_Time[0][0].values[1] = new Array(20,20,20,20,21,21,21,21,21,21,21,21,21,21,21,21,21,20,20,20);
+    document.MM_Time[0][0].values[1].prop = "top";
+    if (!ns4) {
+        document.MM_Time[0][0].values[0].prop2 = "style";
+        document.MM_Time[0][0].values[1].prop2 = "style";
+    }
+    document.MM_Time[0][1] = new String("behavior");
+    document.MM_Time[0][1].frame = 55;
+    document.MM_Time[0][1].value = "MM_timelineGoto('Timeline1','1')";
+    document.MM_Time[0].lastFrame = 55;
+    for (i=0; i<document.MM_Time.length; i++) {
+        document.MM_Time[i].ID = null;
+        document.MM_Time[i].curFrame = 0;
+        document.MM_Time[i].delay = 1000/document.MM_Time[i].fps;
+    }
+}
+//-->
+</script>
+</head>
+
+
+<body onLoad="MM_timelinePlay('Timeline1');MM_preloadImages('logo/film02.gif','logo/architektur02.gif','logo/webdesign02.gif','logo/kommunikation02.gif','logo/symposium02.gif','logo/kontakt02.gif','logo/impressum02.gif','logo/links02.gif','logo/newsletter01.gif')">
+
+<center>
+<form name="form1"> </form>
+
+<div align="left"></div>
+
+<div align="left">
+<p class="mlink">&nbsp;</p>
+
+<table class="blue" align="left" border="0" cellpadding="5" cellspacing="0" height="706" width="513">
+
+  <tbody>
+
+    <tr>
+
+      <td class="td-mainmenu" height="613" valign="top" width="17">
+      <p class="mnmnu" style="margin-top: 12px; margin-bottom: 12px;"></p>
+
+      </td>
+
+      <td height="613" valign="top" width="396">
+      <div align="center">
+      <table border="0" width="100%">
+
+        <tbody>
+
+          <tr>
+
+            <td width="24%">&nbsp;</td>
+
+            <td width="76%">&nbsp;</td>
+
+          </tr>
+
+          <tr>
+
+            <td height="22" width="24%">&nbsp;</td>
+
+            <td height="22" width="76%"><font face="Geneva, Arial, Helvetica, san-serif" size="+3"><b><font color="#000000" face="Verdana, Arial, Helvetica, sans-serif"><font class="td-mainmenu" size="+1"><span class="schrift02">ZEBRUAR.com</span></font></font></b></font>
+            <span class="schrift02"></span><font size="-5"><b><font color="#000000" face="Verdana, Arial, Helvetica, sans-serif"><span class="schrift01">interaktive Medien</span></font></b></font>
+            </td>
+
+          </tr>
+
+        </tbody>
+      </table>
+
+      <p align="left">&nbsp;</p>
+
+      </div>
+
+      <p class="mnmnu" style="margin-top: 12px; margin-bottom: 12px;">&nbsp;</p>
+
+      <p class="mnmnu" style="margin-top: 12px; margin-bottom: 12px;">&nbsp;</p>
+
+      <p class="mnmnu" style="margin-top: 12px; margin-bottom: 12px;">&nbsp;</p>
+
+      <p class="mnmnu" style="margin-top: 12px; margin-bottom: 12px;">&nbsp;</p>
+
+      <p class="mnmnu" style="margin-top: 12px; margin-bottom: 12px;">&nbsp;</p>
+
+      <p class="mnmnu" style="margin-top: 12px; margin-bottom: 12px;">&nbsp;</p>
+
+      <p class="mnmnu" style="margin-top: 12px; margin-bottom: 12px;">&nbsp;</p>
+
+      <table border="0" height="72%" width="100%">
+
+        <tbody>
+
+          <tr>
+
+            <td height="295" width="24%">&nbsp;</td>
+
+            <td height="295" width="76%">
+            <div align="left">
+            <table border="0" height="148" width="100%">
+
+              <tbody>
+
+                <tr>
+
+                  <td height="22" width="5%">&nbsp;</td>
+
+                  <td width="5%">&nbsp;</td>
+
+                  <td width="5%">&nbsp;</td>
+
+                  <td width="15%">&nbsp;</td>
+
+                  <td width="2%">&nbsp;</td>
+
+                  <td width="5%">&nbsp;</td>
+
+                  <td width="12%">&nbsp;</td>
+
+                  <td width="5%">&nbsp;</td>
+
+                  <td width="5%">&nbsp;</td>
+
+                  <td width="5%">&nbsp;</td>
+
+                  <td width="36%">&nbsp;</td>
+
+                </tr>
+
+                <tr>
+
+                  <td height="120"><a href="https://www.facebook.com/raihansmeyer?ref=bookmarks" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image2','','logo/architektur02.gif',1)"><img src="logo/architektur.gif" alt="architecture townplaning i" name="Image2" border="0" height="118" width="13"></a></td>
+
+                  <td><a href="https://www.facebook.com/raihansmeyer?ref=bookmarks"><img src="logo/foto.gif" alt="photography" name="Image3" border="0" height="118" width="13"></a></td>
+
+                  <td><a href="https://www.facebook.com/raihansmeyer?ref=bookmarks" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image12','','logo/film02.gif',1)"><img src="logo/film.gif" alt="movie video flash animation" name="Image12" border="0" height="118" width="13"></a></td>
+
+                  <td><a href="https://www.facebook.com/raihansmeyer?ref=bookmarks" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image5','','logo/webdesign02.gif',1)"><img src="logo/webdesign.gif" alt="webdesign" name="Image5" border="0" height="118" width="13"></a></td>
+
+                  <td><a href="invorbreitung.htm" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image6','','logo/kommunikation02.gif',1)"><img src="logo/kommunikation.gif" alt="communication" name="Image6" border="0" height="118" width="13"></a></td>
+
+                  <td><a href="https://www.facebook.com/raihansmeyer?ref=bookmarks" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image7','','logo/symposium02.gif',1)"><img src="logo/symposium.gif" alt="symposium " name="Image7" border="0" height="118" width="13"></a></td>
+
+                  <td>&nbsp;</td>
+
+                  <td><a href="impressum.htm" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image9','','logo/impressum02.gif',1)"><img src="logo/impressum.gif" alt="impressum" name="Image9" border="0" height="118" width="13"></a></td>
+
+                  <td><a href="contact.htm" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image8','','logo/kontakt02.gif',1)"><img src="logo/kontakt.gif" alt="contact" name="Image8" border="0" height="118" width="13"></a></td>
+
+                  <td><a href="https://www.facebook.com/raihansmeyer?ref=bookmarks" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image10','','logo/links02.gif',1)"><img src="logo/links.gif" alt="links" name="Image10" border="0" height="118" width="13"></a></td>
+
+                  <td><a href="datenschutz.html" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image11','','logo/newsletter01.gif',1)"><img src="logo/newsletter.gif" alt="datenschutz" name="Image11" width="13" height="118" border="0" align="bottom"></a></td>
+
+                </tr>
+
+              </tbody>
+            </table>
+
+            <div id="layer" style="border: 1px none rgb(0, 0, 0); z-index: 19; left: 680px; width: 12px; position: absolute; top: 20px; height: 700px; background-color: rgb(0, 0, 0);"></div>
+
+            <pre>&nbsp;</pre>
+
+            </div>
+
+            <div align="right"> </div>
+
+            <div align="right">
+            <pre><b><font color="#000000"><span class="schrift01"><br></span></font></b></pre>
+
+            <pre><b><font color="#000000"><span class="schrift01"><br></span></font></b><span class="schrift01"></span></pre>
+
+            </div>
+
+            </td>
+
+          </tr>
+
+          <tr>
+
+            <td height="261" width="24%">&nbsp;</td>
+
+            <td height="261" width="76%">
+            <pre>&nbsp;</pre>
+
+            </td>
+
+          </tr>
+
+        </tbody>
+      </table>
+
+      <p class="mnmnu" style="margin-top: 12px; margin-bottom: 12px;">&nbsp;</p>
+
+      <pre class="mnmnu" style="margin-top: 12px; margin-bottom: 12px;">&nbsp;</pre>
+
+      <p class="mnmnu" style="margin-top: 12px; margin-bottom: 12px;">&nbsp;</p>
+
+      <p class="mnmnu" style="margin-top: 12px; margin-bottom: 12px;">&nbsp; </p>
+
+      </td>
+
+      <td class="td-body" height="613" valign="top" width="70">
+      <p>&nbsp;</p>
+
+      <p>&nbsp;</p>
+
+      <p>&nbsp;</p>
+
+      <p></p>
+
+      <p>&nbsp;</p>
+
+      <p>&nbsp;</p>
+
+      <p>&nbsp;</p>
+
+      <p>&nbsp; </p>
+
+      <p>&nbsp;</p>
+
+      <p>&nbsp;</p>
+
+      <p> </p>
+
+      <p class="mnmnu" style="margin-top: 12px; margin-bottom: 12px;">&nbsp;</p>
+
+      <p class="mnmnu" style="margin-top: 12px; margin-bottom: 12px;">&nbsp;</p>
+
+      <p class="mnmnu" style="margin-top: 12px; margin-bottom: 12px;">&nbsp;</p>
+
+      <p class="mnmnu" style="margin-top: 12px; margin-bottom: 12px;">&nbsp;</p>
+
+      <p class="mnmnu" style="margin-top: 12px; margin-bottom: 12px;">&nbsp;</p>
+
+      <p class="mnmnu" style="margin-top: 12px; margin-bottom: 12px;">&nbsp;</p>
+
+      </td>
+
+    </tr>
+
+  </tbody>
+</table>
+
+<table border="0" height="400" width="100%">
+
+  <tbody>
+
+    <tr>
+
+      <td height="486" valign="top" width="973">
+      <blockquote>
+        <div id="l004" style="border: 1px none rgb(0, 0, 0); z-index: 19; left: 864px; width: 11px; position: absolute; top: 21px; height: 700px; background-color: rgb(0, 0, 0);"></div>
+
+        <div id="a8" style="border: 1px none rgb(0, 0, 0); z-index: 19; left: 890px; width: 10px; position: absolute; top: 20px; height: 700px; background-color: rgb(0, 0, 0);"></div>
+
+        <div id="a1/default.htm0" style="border: 1px none rgb(0, 0, 0); z-index: 19; left: 952px; width: 12px; position: absolute; top: 20px; height: 700px; background-color: rgb(0, 0, 0);"></div>
+
+        <div id="a3" style="border: 1px none rgb(0, 0, 0); z-index: 19; left: 740px; width: 12px; position: absolute; top: 20px; height: 700px; background-color: rgb(0, 0, 0);"></div>
+
+        <div id="a5" style="border: 1px none rgb(0, 0, 0); z-index: 19; left: 800px; width: 12px; position: absolute; top: 20px; height: 700px; background-color: rgb(0, 0, 0);"></div>
+
+        <div id="a4" style="border: 1px none rgb(0, 0, 0); z-index: 19; left: 772px; width: 12px; position: absolute; top: 20px; height: 700px; background-color: rgb(0, 0, 0);"></div>
+
+        <div id="a9" style="border: 1px none rgb(0, 0, 0); z-index: 19; left: 920px; width: 12px; position: absolute; top: 20px; height: 700px; background-color: rgb(0, 0, 0);"></div>
+
+        <div id="a2" style="border: 1px none rgb(0, 0, 0); z-index: 19; left: 710px; width: 12px; position: absolute; top: 20px; height: 700px; background-color: rgb(0, 0, 0);"></div>
+
+        <div id="a1/default.htm1" style="border: 1px none rgb(0, 0, 0); z-index: 19; left: 980px; width: 12px; position: absolute; top: 20px; height: 700px; background-color: rgb(0, 0, 0);"></div>
+
+        <div id="a1/default.htm5" style="border: 1px none rgb(0, 0, 0); z-index: 19; left: 1100px; width: 12px; position: absolute; top: 20px; height: 700px; background-color: rgb(0, 0, 0);"></div>
+
+        <div id="a1/default.htm2" style="border: 1px none rgb(0, 0, 0); z-index: 19; left: 1010px; width: 12px; position: absolute; top: 20px; height: 700px; background-color: rgb(0, 0, 0);"></div>
+
+        <div id="a6" style="border: 1px none rgb(0, 0, 0); z-index: 19; left: 830px; width: 12px; position: absolute; top: 20px; height: 700px; background-color: rgb(0, 0, 0);"></div>
+
+        <div id="a1/default.htm4" style="border: 1px none rgb(0, 0, 0); z-index: 19; left: 1070px; width: 12px; position: absolute; top: 20px; height: 700px; background-color: rgb(0, 0, 0);"></div>
+
+        <div id="a1/default.htm3" style="border: 1px none rgb(0, 0, 0); z-index: 19; left: 1040px; width: 12px; position: absolute; top: 20px; height: 700px; background-color: rgb(0, 0, 0);"></div>
+
+        <p class="mlink" align="right">&nbsp;</p>
+
+        <p class="noborder" align="right">&nbsp;</p>
+
+        <p align="right">&nbsp;</p>
+
+        <p class="table-footer" align="right">&nbsp;</p>
+
+        <p align="right">&nbsp;</p>
+
+        <blockquote>
+          <blockquote>
+            <blockquote>
+              <p>&nbsp;</p>
+
+              <p>&nbsp;</p>
+
+              <p>&nbsp;</p>
+
+              <p>&nbsp;</p>
+
+              <p>&nbsp;</p>
+
+            </blockquote>
+
+          </blockquote>
+
+        </blockquote>
+
+      </blockquote>
+
+      <p>&nbsp;</p>
+
+      </td>
+
+    </tr>
+
+  </tbody>
+</table>
+
+<p>&nbsp;</p>
+
+<p>&nbsp;</p>
+
+<p>&nbsp;</p>
+
+<p>&nbsp;</p>
+
+</div>
+
+</center>
+
+
+<script language="javascript" src="%3Cscript" type="text/javascript">
+var _gaq = _gaq || [];
+_gaq.push(['_setAccount', 'UA-16642009-2']);
+_gaq.push(['_trackPageview']);
+(function() {
+var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+})();
+</script>
+</body>
+</html>
